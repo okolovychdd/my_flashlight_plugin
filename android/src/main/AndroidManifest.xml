@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Спалах не обов'язковий: на пристроях без нього плагін повертає NO_FLASH -->
+  <uses-feature
+    android:name="android.hardware.camera.flash"
+    android:required="false" />
+</manifest>
